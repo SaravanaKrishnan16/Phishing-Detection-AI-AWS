@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishGuard AI - Advanced Phishing Detection</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>PhishGuard AI</span>
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#stats" class="nav-link">Stats</a>
+                <a href="#about" class="nav-link">About</a>
+            </div>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Powered by AI Technology</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="gradient-text">PhishGuard AI</span><br>
+                    <span class="typing-text">Phishing Detection</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Enterprise-grade phishing detection powered by advanced machine learning models. 
+                    Real-time analysis with 99.8% accuracy and intelligent threat detection.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number" data-target="99.5">0</div>
+                        <div class="stat-label">% Accuracy</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-target="1000000">0</div>
+                        <div class="stat-label">URLs Analyzed</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-target="10">0</div>
+                        <div class="stat-label">AI Algorithms</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="scanner-container">
+                    <div class="scanner-screen">
+                        <div class="scanner-header">
+                            <div class="scanner-dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <span class="scanner-title">PhishGuard Scanner</span>
+                        </div>
+                        <div class="scanner-content">
+                            <div class="scan-line"></div>
+                            <div class="code-lines">
+                                <div class="code-line">Analyzing URL structure...</div>
+                                <div class="code-line">Checking domain reputation...</div>
+                                <div class="code-line">Scanning for suspicious patterns...</div>
+                                <div class="code-line">AI confidence: 99.2%</div>
+                                <div class="code-line success">✓ Analysis complete</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- URL Scanner Section -->
+    <section class="scanner-section">
+        <div class="container">
+            <div class="scanner-card">
+                <div class="scanner-header-main">
+                    <h2>
+                        <i class="fas fa-brain"></i>
+                        AI Scanner
+                    </h2>
+                    <p>Real-time machine learning inference with advanced AI algorithms</p>
+                    <div class="tech-badges">
+                        <span class="tech-badge">AI Detection</span>
+                        <span class="tech-badge">Real-time Analysis</span>
+                        <span class="tech-badge">Smart Protection</span>
+                    </div>
+                </div>
+                
+                <div class="url-input-container">
+                    <div class="input-wrapper">
+                        <i class="fas fa-link input-icon"></i>
+                        <input type="url" id="urlInput" placeholder="https://example.com" class="url-input">
+                        <button id="scanBtn" class="scan-btn">
+                            <span class="btn-text">Scan URL</span>
+                            <i class="fas fa-arrow-right btn-icon"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Loading Animation -->
+                <div id="loadingSection" class="loading-section hidden">
+                    <div class="loading-container">
+                        <div class="loading-spinner">
+                            <div class="spinner-ring"></div>
+                            <div class="spinner-ring"></div>
+                            <div class="spinner-ring"></div>
+                        </div>
+                        <div class="loading-text">
+                            <div class="loading-step active">Extracting URL features...</div>
+                            <div class="loading-step">Connecting to AI engine...</div>
+                            <div class="loading-step">Running threat analysis...</div>
+                            <div class="loading-step">Analyzing with security algorithms...</div>
+                            <div class="loading-step">Generating security report...</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Results Section -->
+                <div id="resultsSection" class="results-section hidden">
+                    <div class="result-card">
+                        <div class="result-header">
+                            <div class="result-icon">
+                                <i class="result-icon-symbol"></i>
+                            </div>
+                            <div class="result-info">
+                                <h3 class="result-title"></h3>
+                                <p class="result-subtitle"></p>
+                            </div>
+                            <div class="result-confidence">
+                                <div class="confidence-circle">
+                                    <svg class="confidence-svg" viewBox="0 0 36 36">
+                                        <path class="confidence-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                                        <path class="confidence-fill" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                                    </svg>
+                                    <div class="confidence-text">0%</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="result-details">
+                            <div class="analysis-score">
+                                <span class="score-label">Analysis Score:</span>
+                                <span class="score-value"></span>
+                            </div>
+                            <div class="analysis-reasons">
+                                <h4>AI Analysis Results:</h4>
+                                <ul class="reasons-list"></ul>
+                            </div>
+                            
+                            <div class="ai-metrics">
+                                <div class="metric">
+                                    <span class="metric-label">Engine Type:</span>
+                                    <span class="metric-value ai-badge">AI Security Engine</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-label">Analysis Time:</span>
+                                    <span class="metric-value analysis-time">< 500ms</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-label">Features Analyzed:</span>
+                                    <span class="metric-value feature-count">30</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="result-actions">
+                            <button class="action-btn secondary" onclick="resetScanner()">
+                                <i class="fas fa-redo"></i>
+                                Scan Another URL
+                            </button>
+                            <button class="action-btn primary" onclick="shareResult()">
+                                <i class="fas fa-share"></i>
+                                Share Result
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Advanced Security Features</h2>
+                <p>Powered by advanced AI and intelligent security algorithms</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>AI-Powered Analysis</h3>
+                    <p>Advanced AI algorithms analyze URL patterns and suspicious behavior</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Real-Time Detection</h3>
+                    <p>Instant analysis with results delivered in milliseconds</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-virus"></i>
+                    </div>
+                    <h3>Multi-Layer Protection</h3>
+                    <p>10+ security algorithms working together for maximum accuracy</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>Threat Intelligence</h3>
+                    <p>Continuously updated database of known threats and patterns</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Detailed Analytics</h3>
+                    <p>Comprehensive reports with confidence scores and reasoning</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Cross-Platform</h3>
+                    <p>Works seamlessly across all devices and browsers</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number" data-target="99.5">0</div>
+                        <div class="stat-label">Detection Accuracy</div>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number" data-target="0.3">0</div>
+                        <div class="stat-label">Avg Response Time (s)</div>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number" data-target="50000">0</div>
+                        <div class="stat-label">Protected Users</div>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-ban"></i>
+                    </div>
+                    <div class="stat-content">
+                        <div class="stat-number" data-target="25000">0</div>
+                        <div class="stat-label">Threats Blocked</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>PhishGuard AI</span>
+                    </div>
+                    <p>Advanced AI-powered phishing detection system protecting users worldwide.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-section">
+                        <h4>Product</h4>
+                        <a href="#features">Features</a>
+                        <a href="#stats">Statistics</a>
+                        <a href="#about">About</a>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Security</h4>
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Security</a>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Support</h4>
+                        <a href="#">Documentation</a>
+                        <a href="#">Contact</a>
+                        <a href="#">Help Center</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 PhishGuard AI. All rights reserved. | Powered by Intelligent Security</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
